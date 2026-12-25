@@ -1,0 +1,14 @@
+{
+  "fonts/JetBrainsMonoNerdFont-Bold.ttf": "e490660ad75e0b152c93b1604c2ea1a4ea675f1b8a3fe0d005b1998568f99f1f",
+  "fonts/JetBrainsMonoNerdFont-Regular.ttf": "1c680e8cde9fcf8b88a5605ce8d1fb94dd3fb15841f7ca7bf4c55664855e5611",
+  "fonts/OFL.txt": "30f0c136e3c88e422d0791acd97238870f9054a9729bc34cf2ff0d4ed8cac4ad",
+  "plugins/zsh-autosuggestions/LICENSE": "4598a6be0b8d7f2b708da5259d2a30d4e15e59b3c66781bab9e27744a9f859d8",
+  "plugins/zsh-autosuggestions/zsh-autosuggestions.zsh": "eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a",
+  "plugins/zsh-syntax-highlighting/.revision-hash": "930dd156367c094f346a3c5a65a27621740dfc0868a47cd88f2548421bc4808a",
+  "plugins/zsh-syntax-highlighting/.version": "a66780da23103beaf12432b418508966b31a2a3a787f9468a5b6cdaa8667c1ef",
+  "plugins/zsh-syntax-highlighting/COPYING.md": "d810908db3cb75d30e46f5e55b18c8f483e1bc625b8f7dc5a581f5ad353af82e",
+  "plugins/zsh-syntax-highlighting/highlighters/brackets/brackets-highlighter.zsh": "b3ac4a66edf133b8f029332e787b7d36e2e1d7cabec0d271f7e5fe6724490dd3",
+  "plugins/zsh-syntax-highlighting/highlighters/main/main-highlighter.zsh": "b338a0b6b71ee276a5ff8979cb655d8fa940b15e7993706de33275984962f515",
+  "plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh": "156ebe9530eb991dcef54d476967e2ff4338d35dabaaff9e5462673a287cc63b",
+  "zsh/init.zsh": "756118ea06f34abe2b3c6c5d007f850e07ee6ad059e08f674e78a907dcd6faf1"
+}

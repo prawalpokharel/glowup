@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "glowup"
+version = "0.1.0"
+description = "One command to make a default macOS terminal look good and feel friendlier. Fully undoable."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["terminal", "zsh", "macos", "theme", "prompt", "dotfiles", "beginner"]
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Shells",
+  "Topic :: Terminals",
+]
+
+[project.scripts]
+glowup = "glowup.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pillow>=10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/glowup"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "tools", "docs", "examples", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
